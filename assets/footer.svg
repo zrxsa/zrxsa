@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="84" viewBox="0 0 1200 84" role="img" aria-label="Dark wave footer">
+  <defs>
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F97316" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="waveFill" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="50%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#0B1120"/>
+    </linearGradient>
+    <clipPath id="clip">
+      <rect width="1200" height="84" rx="12"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="84" fill="#090E1A"/>
+    <path d="M0,36 C240,76 460,4 720,40 C930,68 1080,18 1200,34 L1200,84 L0,84 Z" fill="url(#waveFill)"/>
+    <path d="M0,36 C240,76 460,4 720,40 C930,68 1080,18 1200,34" fill="none" stroke="url(#waveGrad)" stroke-width="2.5"/>
+    <rect x="0.75" y="0.75" width="1198.5" height="82.5" rx="11.5" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+  </g>
+</svg>
