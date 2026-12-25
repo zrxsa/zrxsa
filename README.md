@@ -21,7 +21,7 @@
 
 ### About
 
-Systems-oriented developer working primarily in **Rust**, **JavaScript (Node.js)**, and **Python** on Windows.
+Computer & Network Engineering student and systems-oriented developer working primarily in **Rust**, **JavaScript (Node.js)**, and **Python** on Windows.
 
 - **Systems & Desktop Engineering:** Working on Win32 windowing, DWM / DirectComposition glass surfaces, shell and tray host internals, GPU-accelerated UI (`GPUI`, `egui`/`wgpu`), RTL localization, and performance profiling, benchmarking, and eliminating UI-thread and Win32 overhead.
 - **Open-Source Contributor:** Active contributor to [**rustyfiles**](https://github.com/gelenmedya/rustyfiles), shipping focused, unit-tested fixes and measurable performance improvements across shell/tray lifecycle, preview pane, DirectLook, drag-and-drop, input handling, and hot-path rendering.
