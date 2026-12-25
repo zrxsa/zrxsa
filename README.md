@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="zrx — Rust Systems and Windows Desktop Developer" width="100%" />
+  <img src="./assets/banner.svg" alt="zrx - Rust Systems and Windows Desktop Developer" width="100%" />
 </p>
 
 <p align="center">
@@ -23,26 +23,51 @@
 
 Systems-oriented developer working primarily in **Rust**, **JavaScript (Node.js)**, and **Python** on Windows.
 
-- **Systems & Desktop Engineering:** Diving deep into Win32 windowing, DWM / DirectComposition glass surfaces, shell & tray host internals, GPU-accelerated UI (`GPUI`, `egui`/`wgpu`), and RTL localization.
-- **Open-Source Contributor:** Active contributor to [**rustyfiles**](https://github.com/gelenmedya/rustyfiles) — shipping surgical, unit-tested fixes across shell/tray lifecycle, preview pane, DirectLook, drag-and-drop, and input handling.
+- **Systems & Desktop Engineering:** Working on Win32 windowing, DWM / DirectComposition glass surfaces, shell and tray host internals, GPU-accelerated UI (`GPUI`, `egui`/`wgpu`), RTL localization, and performance profiling, benchmarking, and eliminating UI-thread and Win32 overhead.
+- **Open-Source Contributor:** Active contributor to [**rustyfiles**](https://github.com/gelenmedya/rustyfiles), shipping focused, unit-tested fixes and measurable performance improvements across shell/tray lifecycle, preview pane, DirectLook, drag-and-drop, input handling, and hot-path rendering.
 - **Automation & Security Tooling:** Building low-latency Discord anti-nuke protection bots in Rust (`twilight-rs` + `Tokio`), interactive web-backed Discord systems (`discord.js v14`), and Windows dedicated server controllers.
 
 ---
 
-### Open-Source Contributions — [`gelenmedya/rustyfiles`](https://github.com/gelenmedya/rustyfiles)
+### Open-Source Contributions: [`gelenmedya/rustyfiles`](https://github.com/gelenmedya/rustyfiles)
+
+**33 merged PRs (0 open)** | **Top #12 contributor** on `main` (**36 commits**, **5,061++ / 466--** lines changed)
 
 | Area | Highlights |
 |---|---|
+| **Performance & Profiling** | Landed 6 benchmarked speed PRs: fixed date probe in Details view / `auto_cols` (`#5527`), `navtree` buffer trimming and batched child removals (`#5528`), faster RTL word wrapping and `plain_text` line cache (`#5529`), Explorer checks only on mirror ticks in `trayhost` (`#5530`), early name matching and stop-early folder search (`#5531`), and `keylayer` caching with idle probe throttling (`#5532`). Completed a 100-item performance audit on `main` (`40696778`) covering 26 high-impact, 54 medium, and 20 smaller items (UI-thread blocking, per-frame work, Win32/OS call overhead, and GPU/memory leaks) with exact line numbers, code snippets, and measurement steps. |
 | **Win32 Shell & Windowing** | Eliminated tray-host startup races with Explorer (`#4210`), synchronous `WM_SIZE`/`WM_MOVE` `RefCell` borrow faults on window close (`#4765`), and noisy DirectComposition fallback errors on closed windows (`#4766`). |
-| **Preview Pane & DirectLook** | Fixed minimized document preview overlays (`#4773`), clipped scrolled-off previews + per-file scroll reset (`#4777`), focus/blur recovery after auto-close (`#4477`), and raising covered/minimized previews with Space (`#4772`). |
+| **Preview Pane & DirectLook** | Fixed minimized document preview overlays (`#4773`), clipped scrolled-off previews with per-file scroll reset (`#4777`), focus/blur recovery after auto-close (`#4477`), and raising covered/minimized previews with Space (`#4772`). |
 | **UX, Drag-and-Drop & Input** | Scoped spring-loaded folders per view slot (`#4781`), suppressed convert ring over folder targets (`#4782`), bound hardware browser Back/Forward keys (`#4783`), and enabled opt-in Arabic, Hebrew, and Persian beta UI (`#4473`). |
 
 <details>
-<summary><b>View merged Pull Requests on gelenmedya/rustyfiles</b></summary>
+<summary><b>View all 33 merged Pull Requests on gelenmedya/rustyfiles</b></summary>
 <br />
 
 | PR | Title | Area |
 |---|---|---|
+| [#5532](https://github.com/gelenmedya/rustyfiles/pull/5532) | Keylayer skips repeated foreground lookups and idle background probes | Performance / `winkey` |
+| [#5531](https://github.com/gelenmedya/rustyfiles/pull/5531) | Folder search matches names before building entries and stops early | Performance / Search |
+| [#5530](https://github.com/gelenmedya/rustyfiles/pull/5530) | Tray host checks for Explorer only on mirror ticks | Performance / Tray Host |
+| [#5529](https://github.com/gelenmedya/rustyfiles/pull/5529) | RTL text wraps long words faster and caches plain-text lines | Performance / `rf-ui` |
+| [#5528](https://github.com/gelenmedya/rustyfiles/pull/5528) | NavTree frees trimmed node buffers and batches child removals | Performance / `rf-core` |
+| [#5527](https://github.com/gelenmedya/rustyfiles/pull/5527) | Details view keeps a fixed date probe across frames | Performance / Details View |
+| [#5066](https://github.com/gelenmedya/rustyfiles/pull/5066) | Deleting a focused item keeps the cursor at its row | Folder View / UX |
+| [#5065](https://github.com/gelenmedya/rustyfiles/pull/5065) | Taskbar hide fight budget can trigger on the 1-second timer | Win32 / Taskbar |
+| [#5063](https://github.com/gelenmedya/rustyfiles/pull/5063) | Dock glass recovers after the monitor wakes | Dock / `rf-glass` |
+| [#5056](https://github.com/gelenmedya/rustyfiles/pull/5056) | Open Settings search results via ms-settings URIs | Settings / Shell |
+| [#5002](https://github.com/gelenmedya/rustyfiles/pull/5002) | Sidebar icon rail and hover-expanded sidebar stay in scroll sync | Sidebar / UI |
+| [#4999](https://github.com/gelenmedya/rustyfiles/pull/4999) | Recycle Bin item delete retries with elevation when access is denied | File Ops / Elevation |
+| [#4993](https://github.com/gelenmedya/rustyfiles/pull/4993) | F5 refreshes image thumbnails and keys include file size | Thumbnails / Cache |
+| [#4988](https://github.com/gelenmedya/rustyfiles/pull/4988) | Cancelling a stalled virtual clipboard paste closes the partial file | Clipboard / Win32 |
+| [#4986](https://github.com/gelenmedya/rustyfiles/pull/4986) | Keep custom tab names across session restore and dual-pane switches | Workspace / Tabs |
+| [#4979](https://github.com/gelenmedya/rustyfiles/pull/4979) | Shell guard enforces single instance and ignores AnotherHost exits | Shell Guard |
+| [#4975](https://github.com/gelenmedya/rustyfiles/pull/4975) | Dock reloads rustyfiles app icon when chosen in Settings | Dock / Icons |
+| [#4960](https://github.com/gelenmedya/rustyfiles/pull/4960) | Keep hidden tray host window hidden and give it a default arrow cursor | Shell / Tray Host |
+| [#4955](https://github.com/gelenmedya/rustyfiles/pull/4955) | FrameRust is recognised as a live wallpaper app | Desktop / Wallpaper |
+| [#4944](https://github.com/gelenmedya/rustyfiles/pull/4944) | Dock restores minimized Delphi TApplication windows via SC_RESTORE | Dock / Win32 |
+| [#4939](https://github.com/gelenmedya/rustyfiles/pull/4939) | Desktop cover reloads wallpaper when its file is rewritten in place | Desktop / Wallpaper |
+| [#4935](https://github.com/gelenmedya/rustyfiles/pull/4935) | Horizontal scroll in Columns view no longer scrolls columns vertically | Columns View / Input |
 | [#4783](https://github.com/gelenmedya/rustyfiles/pull/4783) | Browser Back and Forward keys navigate folder history | Input / Actions |
 | [#4782](https://github.com/gelenmedya/rustyfiles/pull/4782) | Drag convert ring stays closed while resting over a folder or program | Drag & Drop |
 | [#4781](https://github.com/gelenmedya/rustyfiles/pull/4781) | Spring-loaded folders stop flickering when shown in multiple places | Drag & Drop |
@@ -104,10 +129,19 @@ Systems-oriented developer working primarily in **Rust**, **JavaScript (Node.js)
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/gelenmedya/rustyfiles"><b>gelenmedya/rustyfiles</b></a> <sub>(Contributor)</sub><br />
-      <sub>Fast Rust file manager &amp; Windows desktop shell replacement — active contributor across Win32, DirectComposition, previews, and RTL.</sub><br /><br />
+      <sub>Fast Rust file manager &amp; Windows desktop shell replacement. Active contributor across Win32, DirectComposition, previews, RTL, and performance profiling.</sub><br /><br />
       <img src="https://img.shields.io/badge/Rust-0D1117?style=flat-square&logo=rust&logoColor=F97316" alt="Rust" />
       <img src="https://img.shields.io/badge/Win32%20%2F%20DWM-0D1117?style=flat-square&logo=windows&logoColor=38BDF8" alt="Win32 / DWM" />
       <img src="https://img.shields.io/badge/GPUI-0D1117?style=flat-square&logo=rust&logoColor=C084FC" alt="GPUI" />
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://github.com/zrxsa/hypertask"><b>zrxsa/hypertask</b></a><br />
+      <sub>Windows task manager written in Rust with Process Wait Chain Traversal (showing why a process is waiting), active camera and microphone process detection (Sensors / Inspector), and live process usage comparison against a pinned baseline snapshot.</sub><br /><br />
+      <img src="https://img.shields.io/badge/Rust-0D1117?style=flat-square&logo=rust&logoColor=F97316" alt="Rust" />
+      <img src="https://img.shields.io/badge/Win32%20%2F%20WCT-0D1117?style=flat-square&logo=windows&logoColor=38BDF8" alt="Win32 / WCT" />
+      <img src="https://img.shields.io/badge/Sensors%20%2F%20Telemetry-0D1117?style=flat-square&logo=speedtest&logoColor=22C55E" alt="Sensors / Telemetry" />
     </td>
   </tr>
 </table>
