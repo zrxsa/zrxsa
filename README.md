@@ -31,15 +31,18 @@ Computer & Network Engineering student and systems-oriented developer working pr
 
 ### Open-Source Contributions: [`gelenmedya/rustyfiles`](https://github.com/gelenmedya/rustyfiles)
 
-**47 merged PRs (10 open)** | **Top #11 contributor** on `main` (**51 commits**, **7,758++ / 736--** lines changed)
+<!-- RUSTYFILES_STATS:START -->
+**47 merged PRs (10 open)** | **Top #8 contributor** on `main` (**51 commits**, **7,758++ / 736--** lines changed)
+<!-- RUSTYFILES_STATS:END -->
 
 | Area | Highlights |
 |---|---|
-| **Performance & Profiling** | Completed a 100-item performance audit on `main` (`40696778`) covering UI-thread blocking, per-frame work, Win32/OS call overhead, and GPU/memory leaks, and landed **16 benchmarked speed PRs** across two waves (plus 10 more open in Wave 3): fixed date probe in `auto_cols` (`#5527`), `navtree` trimming & batched deletes (`#5528`), RTL wrap & line cache (`#5529`), `trayhost` mirror-tick checks (`#5530`), early folder search matching (`#5531`), `keylayer` probe caching (`#5532`), calendar additional clocks/TZ cache (`#5813`), plain-dock glass backoff (`#5843`), dock edge-box double-transform removal (`#5844`), on-demand adaptive tone timer (`#5845`), selection summary cache (`#5846`), dock sprite-atlas icon eviction (`#5847`), off-UI-thread drag/pin folder checks (`#5848`), new-tab/startup folder probes (`#5849`), bookmarks I/O (`#5850`), and thin-dock idle polling (`#5851`). |
+| **Performance & Profiling** | Completed a 100-item performance audit on `main` (`40696778`) covering UI-thread blocking, per-frame work, Win32/OS call overhead, and GPU/memory leaks, and landed benchmarked speed PRs across multiple waves: fixed date probe in `auto_cols` (`#5527`), `navtree` trimming & batched deletes (`#5528`), RTL wrap & line cache (`#5529`), `trayhost` mirror-tick checks (`#5530`), early folder search matching (`#5531`), `keylayer` probe caching (`#5532`), calendar additional clocks/TZ cache (`#5813`), plain-dock glass backoff (`#5843`), dock edge-box double-transform removal (`#5844`), on-demand adaptive tone timer (`#5845`), selection summary cache (`#5846`), dock sprite-atlas icon eviction (`#5847`), off-UI-thread drag/pin folder checks (`#5848`), new-tab/startup folder probes (`#5849`), bookmarks I/O (`#5850`), and thin-dock idle polling (`#5851`). |
 | **Win32 Shell, Notifications & Windowing** | Eliminated tray-host startup races with Explorer (`#4210`), synchronous `WM_SIZE`/`WM_MOVE` `RefCell` borrow faults (`#4765`), noisy DirectComposition fallback logs (`#4766`), Synology Drive `StorageProviderState` sync-status fallback (`#6512`), stuck dock magnification on click-away (`#6513`), toast protocol & out-of-process COM `CustomActivator` handling (`#6514`), and direct `.url` shortcut icon extraction without shell borders (`#6515`). |
 | **Preview Pane & DirectLook** | Fixed minimized document preview overlays (`#4773`), clipped scrolled-off previews with per-file scroll reset (`#4777`), focus/blur recovery after auto-close (`#4477`), and raising covered/minimized previews with Space (`#4772`). |
 | **UX, Drag-and-Drop & Input** | Scoped spring-loaded folders per view slot (`#4781`), suppressed convert ring over folder targets (`#4782`), bound hardware browser Back/Forward keys (`#4783`), and enabled opt-in Arabic, Hebrew, and Persian beta UI (`#4473`). |
 
+<!-- RUSTYFILES_PRS:START -->
 <details>
 <summary><b>View all 47 merged Pull Requests on gelenmedya/rustyfiles</b></summary>
 <br />
@@ -95,6 +98,7 @@ Computer & Network Engineering student and systems-oriented developer working pr
 | [#4210](https://github.com/gelenmedya/rustyfiles/pull/4210) | Wait for Explorer's taskbar before starting the tray host | Shell / Tray Host |
 
 </details>
+<!-- RUSTYFILES_PRS:END -->
 
 ---
 
