@@ -32,7 +32,7 @@ Computer & Network Engineering student and systems-oriented developer working pr
 ### Open-Source Contributions: [`gelenmedya/rustyfiles`](https://github.com/gelenmedya/rustyfiles)
 
 <!-- RUSTYFILES_STATS:START -->
-**47 merged PRs (10 open)** | **Top #8 contributor** on `main` (**51 commits**, **7,758++ / 736--** lines changed)
+**57 merged PRs (0 open)** | **Top #9 contributor** on `main` (**62 commits**, **8,243++ / 876--** lines changed)
 <!-- RUSTYFILES_STATS:END -->
 
 | Area | Highlights |
@@ -44,11 +44,21 @@ Computer & Network Engineering student and systems-oriented developer working pr
 
 <!-- RUSTYFILES_PRS:START -->
 <details>
-<summary><b>View all 47 merged Pull Requests on gelenmedya/rustyfiles</b></summary>
+<summary><b>View all 57 merged Pull Requests on gelenmedya/rustyfiles</b></summary>
 <br />
 
 | PR | Title | Area |
 |---|---|---|
+| [#6537](https://github.com/gelenmedya/rustyfiles/pull/6537) | Cache clipboard paste availability by sequence number and format IDs | Performance / Clipboard |
+| [#6536](https://github.com/gelenmedya/rustyfiles/pull/6536) | Cache collected Settings search metadata across unchanged renders | Performance / Settings |
+| [#6535](https://github.com/gelenmedya/rustyfiles/pull/6535) | Hash only replaced selected entries during folder watcher patches | Performance / Folder View |
+| [#6534](https://github.com/gelenmedya/rustyfiles/pull/6534) | Pause 350 ms dock input-language polling when hidden or fullscreen | Performance / Dock |
+| [#6533](https://github.com/gelenmedya/rustyfiles/pull/6533) | Cache add-on install, extension, and browser checks off the UI thread | Performance / Add-ons |
+| [#6527](https://github.com/gelenmedya/rustyfiles/pull/6527) | Move the dock's 5-second settings file stat off the UI thread | Performance / Dock |
+| [#6526](https://github.com/gelenmedya/rustyfiles/pull/6526) | Run the 800 ms renderer badge poller only while show_perf_info is on | Performance / Workspace |
+| [#6525](https://github.com/gelenmedya/rustyfiles/pull/6525) | Check archive names in the command bar without opening selected files | Performance / Command Bar |
+| [#6524](https://github.com/gelenmedya/rustyfiles/pull/6524) | Share bookmarks via Arc and avoid per-frame clones on the bookmarks bar | Performance / Bookmarks |
+| [#6523](https://github.com/gelenmedya/rustyfiles/pull/6523) | Read cached theme_installed set in theme_card instead of statting disk | Performance / Add-ons |
 | [#6515](https://github.com/gelenmedya/rustyfiles/pull/6515) | Load local .url shortcut icons directly to avoid shell borders | Desktop / Icons |
 | [#6514](https://github.com/gelenmedya/rustyfiles/pull/6514) | Clicking a notification runs its own protocol or COM activation | Dock / Notifications |
 | [#6513](https://github.com/gelenmedya/rustyfiles/pull/6513) | Collapse stuck dock magnification when leaving to another window | Dock / Win32 |
