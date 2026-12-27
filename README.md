@@ -31,21 +31,35 @@ Computer & Network Engineering student and systems-oriented developer working pr
 
 ### Open-Source Contributions: [`gelenmedya/rustyfiles`](https://github.com/gelenmedya/rustyfiles)
 
-**33 merged PRs (0 open)** | **Top #12 contributor** on `main` (**36 commits**, **5,061++ / 466--** lines changed)
+**47 merged PRs (10 open)** | **Top #11 contributor** on `main` (**51 commits**, **7,758++ / 736--** lines changed)
 
 | Area | Highlights |
 |---|---|
-| **Performance & Profiling** | Landed 6 benchmarked speed PRs: fixed date probe in Details view / `auto_cols` (`#5527`), `navtree` buffer trimming and batched child removals (`#5528`), faster RTL word wrapping and `plain_text` line cache (`#5529`), Explorer checks only on mirror ticks in `trayhost` (`#5530`), early name matching and stop-early folder search (`#5531`), and `keylayer` caching with idle probe throttling (`#5532`). Completed a 100-item performance audit on `main` (`40696778`) covering 26 high-impact, 54 medium, and 20 smaller items (UI-thread blocking, per-frame work, Win32/OS call overhead, and GPU/memory leaks) with exact line numbers, code snippets, and measurement steps. |
-| **Win32 Shell & Windowing** | Eliminated tray-host startup races with Explorer (`#4210`), synchronous `WM_SIZE`/`WM_MOVE` `RefCell` borrow faults on window close (`#4765`), and noisy DirectComposition fallback errors on closed windows (`#4766`). |
+| **Performance & Profiling** | Completed a 100-item performance audit on `main` (`40696778`) covering UI-thread blocking, per-frame work, Win32/OS call overhead, and GPU/memory leaks, and landed **16 benchmarked speed PRs** across two waves (plus 10 more open in Wave 3): fixed date probe in `auto_cols` (`#5527`), `navtree` trimming & batched deletes (`#5528`), RTL wrap & line cache (`#5529`), `trayhost` mirror-tick checks (`#5530`), early folder search matching (`#5531`), `keylayer` probe caching (`#5532`), calendar additional clocks/TZ cache (`#5813`), plain-dock glass backoff (`#5843`), dock edge-box double-transform removal (`#5844`), on-demand adaptive tone timer (`#5845`), selection summary cache (`#5846`), dock sprite-atlas icon eviction (`#5847`), off-UI-thread drag/pin folder checks (`#5848`), new-tab/startup folder probes (`#5849`), bookmarks I/O (`#5850`), and thin-dock idle polling (`#5851`). |
+| **Win32 Shell, Notifications & Windowing** | Eliminated tray-host startup races with Explorer (`#4210`), synchronous `WM_SIZE`/`WM_MOVE` `RefCell` borrow faults (`#4765`), noisy DirectComposition fallback logs (`#4766`), Synology Drive `StorageProviderState` sync-status fallback (`#6512`), stuck dock magnification on click-away (`#6513`), toast protocol & out-of-process COM `CustomActivator` handling (`#6514`), and direct `.url` shortcut icon extraction without shell borders (`#6515`). |
 | **Preview Pane & DirectLook** | Fixed minimized document preview overlays (`#4773`), clipped scrolled-off previews with per-file scroll reset (`#4777`), focus/blur recovery after auto-close (`#4477`), and raising covered/minimized previews with Space (`#4772`). |
 | **UX, Drag-and-Drop & Input** | Scoped spring-loaded folders per view slot (`#4781`), suppressed convert ring over folder targets (`#4782`), bound hardware browser Back/Forward keys (`#4783`), and enabled opt-in Arabic, Hebrew, and Persian beta UI (`#4473`). |
 
 <details>
-<summary><b>View all 33 merged Pull Requests on gelenmedya/rustyfiles</b></summary>
+<summary><b>View all 47 merged Pull Requests on gelenmedya/rustyfiles</b></summary>
 <br />
 
 | PR | Title | Area |
 |---|---|---|
+| [#6515](https://github.com/gelenmedya/rustyfiles/pull/6515) | Load local .url shortcut icons directly to avoid shell borders | Desktop / Icons |
+| [#6514](https://github.com/gelenmedya/rustyfiles/pull/6514) | Clicking a notification runs its own protocol or COM activation | Dock / Notifications |
+| [#6513](https://github.com/gelenmedya/rustyfiles/pull/6513) | Collapse stuck dock magnification when leaving to another window | Dock / Win32 |
+| [#6512](https://github.com/gelenmedya/rustyfiles/pull/6512) | Sync status falls back to StorageProviderState for cloud folders | Cloud Sync / COM |
+| [#5851](https://github.com/gelenmedya/rustyfiles/pull/5851) | Stop thin dock cursor polling when hover growth is disabled | Performance / Dock |
+| [#5850](https://github.com/gelenmedya/rustyfiles/pull/5850) | Move bookmarks disk I/O, shell open, and import off the UI thread | Performance / Bookmarks |
+| [#5849](https://github.com/gelenmedya/rustyfiles/pull/5849) | Move new-tab and startup folder checks off the UI thread | Performance / Workspace |
+| [#5848](https://github.com/gelenmedya/rustyfiles/pull/5848) | Move sidebar drag folder probes and pin drop checks off the UI thread | Performance / Drag & Drop |
+| [#5847](https://github.com/gelenmedya/rustyfiles/pull/5847) | Retire evicted dock panel icons from the sprite atlas | Performance / GPU Atlas |
+| [#5846](https://github.com/gelenmedya/rustyfiles/pull/5846) | Cache selection summary and duration key across steady frames | Performance / Folder View |
+| [#5845](https://github.com/gelenmedya/rustyfiles/pull/5845) | Run dock adaptive tone timer only while adaptive tone is enabled | Performance / Dock |
+| [#5844](https://github.com/gelenmedya/rustyfiles/pull/5844) | Avoid transforming dock edge hit boxes twice per frame | Performance / Dock |
+| [#5843](https://github.com/gelenmedya/rustyfiles/pull/5843) | Treat plain-mode dock islands as settled so glass polling backs off | Performance / Dock |
+| [#5813](https://github.com/gelenmedya/rustyfiles/pull/5813) | Cache additional clocks and time zone lookups in the calendar | Performance / Dock Clock |
 | [#5532](https://github.com/gelenmedya/rustyfiles/pull/5532) | Keylayer skips repeated foreground lookups and idle background probes | Performance / `winkey` |
 | [#5531](https://github.com/gelenmedya/rustyfiles/pull/5531) | Folder search matches names before building entries and stops early | Performance / Search |
 | [#5530](https://github.com/gelenmedya/rustyfiles/pull/5530) | Tray host checks for Explorer only on mirror ticks | Performance / Tray Host |
