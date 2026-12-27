@@ -31,7 +31,7 @@ Computer & Network Engineering student and systems-oriented developer working pr
 
 ### Open-Source Contributions: [`gelenmedya/rustyfiles`](https://github.com/gelenmedya/rustyfiles)
 
-**47 merged PRs (10 open)** | **Top #11 contributor** on `main` (**51 commits**, **7,758++ / 736--** lines changed) | **v2 score: #8 (Tier-S, 79.4/100)**
+**47 merged PRs (10 open)** | **Top #11 contributor** on `main` (**51 commits**, **7,758++ / 736--** lines changed)
 
 | Area | Highlights |
 |---|---|
@@ -103,6 +103,22 @@ Computer & Network Engineering student and systems-oriented developer working pr
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/gelenmedya/rustyfiles"><b>gelenmedya/rustyfiles</b></a> <sub>(Contributor)</sub><br />
+      <sub>Fast Rust file manager &amp; Windows desktop shell replacement. Active contributor across Win32, DirectComposition, previews, RTL, and performance profiling.</sub><br /><br />
+      <img src="https://img.shields.io/badge/Rust-0D1117?style=flat-square&logo=rust&logoColor=F97316" alt="Rust" />
+      <img src="https://img.shields.io/badge/Win32%20%2F%20DWM-0D1117?style=flat-square&logo=windows&logoColor=38BDF8" alt="Win32 / DWM" />
+      <img src="https://img.shields.io/badge/GPUI-0D1117?style=flat-square&logo=rust&logoColor=C084FC" alt="GPUI" />
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/zrxsa/hypertask"><b>zrxsa/hypertask</b></a><br />
+      <sub>Windows task manager written in Rust with Process Wait Chain Traversal (showing why a process is waiting), active camera and microphone process detection (Sensors / Inspector), and live process usage comparison against a pinned baseline snapshot.</sub><br /><br />
+      <img src="https://img.shields.io/badge/Rust-0D1117?style=flat-square&logo=rust&logoColor=F97316" alt="Rust" />
+      <img src="https://img.shields.io/badge/Win32%20%2F%20WCT-0D1117?style=flat-square&logo=windows&logoColor=38BDF8" alt="Win32 / WCT" />
+      <img src="https://img.shields.io/badge/Sensors%20%2F%20Telemetry-0D1117?style=flat-square&logo=speedtest&logoColor=22C55E" alt="Sensors / Telemetry" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://github.com/zrxsa/zrx-protection-bot"><b>zrx-protection-bot</b></a><br />
       <sub>High-performance Discord Anti-Nuke &amp; Server Protection Bot built in Rust for instant threat detection and mitigation.</sub><br /><br />
       <img src="https://img.shields.io/badge/Rust-0D1117?style=flat-square&logo=rust&logoColor=F97316" alt="Rust" />
@@ -134,28 +150,12 @@ Computer & Network Engineering student and systems-oriented developer working pr
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td colspan="2" valign="top">
       <a href="https://github.com/zrxsa/arma-reforger-discord-bot"><b>arma-reforger-discord-bot</b></a><br />
       <sub>Discord controller bot for managing Arma Reforger dedicated servers on Windows Server with isolated process lifecycle control.</sub><br /><br />
       <img src="https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=38BDF8" alt="Python" />
       <img src="https://img.shields.io/badge/discord.py-0D1117?style=flat-square&logo=discord&logoColor=818CF8" alt="discord.py" />
       <img src="https://img.shields.io/badge/Windows%20Server-0D1117?style=flat-square&logo=windows&logoColor=00A4EF" alt="Windows Server" />
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/gelenmedya/rustyfiles"><b>gelenmedya/rustyfiles</b></a> <sub>(Contributor)</sub><br />
-      <sub>Fast Rust file manager &amp; Windows desktop shell replacement. Active contributor across Win32, DirectComposition, previews, RTL, and performance profiling.</sub><br /><br />
-      <img src="https://img.shields.io/badge/Rust-0D1117?style=flat-square&logo=rust&logoColor=F97316" alt="Rust" />
-      <img src="https://img.shields.io/badge/Win32%20%2F%20DWM-0D1117?style=flat-square&logo=windows&logoColor=38BDF8" alt="Win32 / DWM" />
-      <img src="https://img.shields.io/badge/GPUI-0D1117?style=flat-square&logo=rust&logoColor=C084FC" alt="GPUI" />
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <a href="https://github.com/zrxsa/hypertask"><b>zrxsa/hypertask</b></a><br />
-      <sub>Windows task manager written in Rust with Process Wait Chain Traversal (showing why a process is waiting), active camera and microphone process detection (Sensors / Inspector), and live process usage comparison against a pinned baseline snapshot.</sub><br /><br />
-      <img src="https://img.shields.io/badge/Rust-0D1117?style=flat-square&logo=rust&logoColor=F97316" alt="Rust" />
-      <img src="https://img.shields.io/badge/Win32%20%2F%20WCT-0D1117?style=flat-square&logo=windows&logoColor=38BDF8" alt="Win32 / WCT" />
-      <img src="https://img.shields.io/badge/Sensors%20%2F%20Telemetry-0D1117?style=flat-square&logo=speedtest&logoColor=22C55E" alt="Sensors / Telemetry" />
     </td>
   </tr>
 </table>
