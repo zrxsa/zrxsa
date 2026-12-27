@@ -31,7 +31,7 @@ Computer & Network Engineering student and systems-oriented developer working pr
 
 ### Open-Source Contributions: [`gelenmedya/rustyfiles`](https://github.com/gelenmedya/rustyfiles)
 
-**47 merged PRs (10 open)** | **Top #11 contributor** on `main` (**51 commits**, **7,758++ / 736--** lines changed)
+**47 merged PRs (10 open)** | **Top #11 contributor** on `main` (**51 commits**, **7,758++ / 736--** lines changed) | **v2 score: #8 (Tier-S, 79.4/100)**
 
 | Area | Highlights |
 |---|---|
