@@ -32,7 +32,7 @@ Computer & Network Engineering student and systems-oriented developer working pr
 ### Open-Source Contributions: [`gelenmedya/rustyfiles`](https://github.com/gelenmedya/rustyfiles)
 
 <!-- RUSTYFILES_STATS:START -->
-**57 merged PRs (4 open)** | **Top #12 contributor** on `main` (**62 commits**, **8,243++ / 876--** lines changed)
+**60 merged PRs (1 open)** | **Top #12 contributor** on `main` (**65 commits**, **8,722++ / 928--** lines changed)
 <!-- RUSTYFILES_STATS:END -->
 
 | Area | Highlights |
@@ -44,11 +44,14 @@ Computer & Network Engineering student and systems-oriented developer working pr
 
 <!-- RUSTYFILES_PRS:START -->
 <details>
-<summary><b>View all 57 merged Pull Requests on gelenmedya/rustyfiles</b></summary>
+<summary><b>View all 60 merged Pull Requests on gelenmedya/rustyfiles</b></summary>
 <br />
 
 | PR | Title | Area |
 |---|---|---|
+| [#7322](https://github.com/gelenmedya/rustyfiles/pull/7322) | Load CSV DirectLook viewer off the UI thread | Performance / DirectLook |
+| [#7321](https://github.com/gelenmedya/rustyfiles/pull/7321) | Load image dimensions and info card metadata off the UI thread | Performance |
+| [#7320](https://github.com/gelenmedya/rustyfiles/pull/7320) | Load email, font and hex DirectLook viewers off the UI thread | Performance / DirectLook |
 | [#6537](https://github.com/gelenmedya/rustyfiles/pull/6537) | Cache clipboard paste availability by sequence number and format IDs | Performance / Clipboard |
 | [#6536](https://github.com/gelenmedya/rustyfiles/pull/6536) | Cache collected Settings search metadata across unchanged renders | Performance / Settings |
 | [#6535](https://github.com/gelenmedya/rustyfiles/pull/6535) | Hash only replaced selected entries during folder watcher patches | Performance / Folder View |
