@@ -32,7 +32,7 @@ Computer & Network Engineering student and systems-oriented developer working pr
 ### Open-Source Contributions: [`gelenmedya/rustyfiles`](https://github.com/gelenmedya/rustyfiles)
 
 <!-- RUSTYFILES_STATS:START -->
-**60 merged PRs (1 open)** | **Top #14 contributor** on `main` (**65 commits**, **0++ / 0--** lines changed)
+**60 merged PRs (1 open)** | **Top #15 contributor** on `main` (**65 commits**, **0++ / 0--** lines changed)
 <!-- RUSTYFILES_STATS:END -->
 
 | Area | Highlights |
